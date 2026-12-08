@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="aj-base" content=".">
+  <title>Ashabul Jannah — Perpustakaan Digital Lirik Sholawat Nabi</title>
+  <meta name="description" content="Temukan dan baca lirik sholawat Nabi Muhammad SAW dalam teks Arab, transliterasi Latin, dan terjemahan Bahasa Indonesia. Cepat, nyaman di HP, tanpa akun.">
+  <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg">
+  <script src="./js/theme-boot.js"></script>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge">Perpustakaan Digital Lirik Sholawat</span>
+          <h1 id="hero-title">Temukan &amp; Baca Lirik Sholawat dengan Nyaman</h1>
+          <p class="hero-desc">
+            Tersedia teks Arab berharakat, transliterasi Latin, dan terjemahan Bahasa Indonesia. Langsung cari judul atau potongan lirik tanpa perlu membuat akun.
+          </p>
+
+          <div class="search-box" role="search" aria-label="Pencarian sholawat">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <label class="sr-only" for="home-search-input">Cari judul atau potongan lirik sholawat</label>
+            <input
+              id="home-search-input"
+              class="search-input"
+              type="search"
+              autocomplete="off"
+              placeholder="Cari judul atau potongan lirik..."
+            >
+            <button
+              id="home-search-clear"
+              type="button"
+              class="search-clear-btn"
+              aria-label="Hapus pencarian"
+              hidden
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+          <p class="search-hint">Hasil muncul seketika saat Anda mengetik — mendukung ejaan Latin maupun tulisan Arab.</p>
+        </div>
+
+        <figure class="hero-visual" style="margin:0;">
+          <img
+            src="./assets/images/masjid-nabawi.svg"
+            alt="Ilustrasi Kubah Hijau Masjid Nabawi Madinah bernuansa zamrud dan emas"
+            width="640"
+            height="400"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <section id="home-search-results-section" class="section" aria-live="polite" hidden>
+      <div class="section-header">
+        <div>
+          <h2>Hasil Pencarian</h2>
+          <p id="home-search-meta" class="muted"></p>
+        </div>
+      </div>
+      <div id="home-search-results" class="card-grid"></div>
+    </section>
+
+    <div id="home-browse-content">
+      <div id="home-status-mount" hidden></div>
+
+      <section class="section" aria-labelledby="home-cat-heading">
+        <div class="section-header">
+          <h2 id="home-cat-heading">Kategori Pilihan</h2>
+          <a href="./kategori/" class="section-link">Semua Kategori →</a>
+        </div>
+        <div id="home-categories-grid" class="category-grid"></div>
+      </section>
+
+      <section id="home-popular-section" class="section" aria-labelledby="home-popular-heading">
+        <div class="section-header">
+          <h2 id="home-popular-heading">Sholawat Populer</h2>
+          <a id="home-view-all-link" href="./sholawat/" class="section-link">Lihat Semua →</a>
+        </div>
+        <div id="home-popular-grid" class="card-grid"></div>
+      </section>
+
+      <section class="section" aria-labelledby="home-newest-heading">
+        <div class="section-header">
+          <h2 id="home-newest-heading">Baru Ditambahkan</h2>
+          <a href="./sholawat/?urut=newest" class="section-link">Urutkan Terbaru →</a>
+        </div>
+        <div id="home-newest-grid" class="card-grid"></div>
+      </section>
+
+      <section id="home-recommended-section" class="section" aria-labelledby="home-rec-heading">
+        <div class="section-header">
+          <h2 id="home-rec-heading">Rekomendasi Bacaan</h2>
+        </div>
+        <div id="home-recommended-grid" class="card-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <nav id="bottom-nav"></nav>
+  <footer id="site-footer"></footer>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+/* Ashabul Jannah Design Tokens (PRD Bagian 11.1 & 11.2) */
+:root {
+  /* Core Palette - Light Mode */
+  --color-primary: #123D32;
+  --color-primary-light: #1E5A49;
+  --color-primary-contrast: #FFFFFF;
+  --color-accent: #D6B66C;
+  --color-accent-dark: #9B7B30;
+
+  --color-bg: #F7F3E9;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EFE9DA;
+  --color-border: #DFD7C5;
+  --color-border-strong: #C5B99E;
+
+  --color-text: #25332F;
+  --color-muted: #5E6C66;
+
+  --color-success: #1B6B47;
+  --color-success-bg: #E6F4EC;
+  --color-warning: #8A5A00;
+  --color-warning-bg: #FDF3DC;
+  --color-danger: #A62B2B;
+  --color-danger-bg: #FCEAEA;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif;
+  --font-arabic: 'Noto Naskh Arabic', 'Amiri', 'Scheherazade New', 'Traditional Arabic', 'Geeza Pro', 'Droid Arabic Naskh', serif;
+
+  /* Reading Font Scale (default: medium) */
+  --arabic-font-size: clamp(1.55rem, 3.4vw, 2.05rem);
+  --arabic-line-height: 2.2;
+  --latin-font-size: 1.05rem;
+  --translation-font-size: 0.96rem;
+
+  /* Spacing & Layout */
+  --container-max: 1120px;
+  --reading-max: 780px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(18, 61, 50, 0.08);
+  --shadow-md: 0 6px 20px rgba(18, 61, 50, 0.10);
+
+  --header-height: 64px;
+  --bottom-nav-height: 64px;
+  --focus-ring: 0 0 0 3px rgba(214, 182, 108, 0.75);
+}
+
+/* Font scale preferences */
+html[data-font-scale="small"] {
+  --arabic-font-size: clamp(1.3rem, 2.8vw, 1.7rem);
+  --arabic-line-height: 2.05;
+  --latin-font-size: 0.95rem;
+  --translation-font-size: 0.88rem;
+}
+
+html[data-font-scale="medium"] {
+  --arabic-font-size: clamp(1.55rem, 3.4vw, 2.05rem);
+  --arabic-line-height: 2.2;
+  --latin-font-size: 1.05rem;
+  --translation-font-size: 0.96rem;
+}
+
+html[data-font-scale="large"] {
+  --arabic-font-size: clamp(1.85rem, 4.2vw, 2.55rem);
+  --arabic-line-height: 2.35;
+  --latin-font-size: 1.18rem;
+  --translation-font-size: 1.06rem;
+}
+
+/* Dark Mode Palette */
+html[data-theme="dark"] {
+  --color-primary: #2D7A64;
+  --color-primary-light: #3A947B;
+  --color-primary-contrast: #FFFFFF;
+  --color-accent: #D6B66C;
+  --color-accent-dark: #E3C884;
+
+  --color-bg: #101A16;
+  --color-surface: #1A2922;
+  --color-surface-subtle: #22352C;
+  --color-border: #2C4338;
+  --color-border-strong: #3E5D4E;
+
+  --color-text: #EDF2EF;
+  --color-muted: #A9BBB2;
+
+  --color-success: #5FD19B;
+  --color-success-bg: #17382A;
+  --color-warning: #F0C466;
+  --color-warning-bg: #362B14;
+  --color-danger: #F28B82;
+  --color-danger-bg: #3B1D1D;
+
+  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="aj-base" content="..">
+  <title>Pengaturan Tampilan &amp; Data Lokal — Ashabul Jannah</title>
+  <meta name="description" content="Atur tema terang/gelap, ukuran teks Arab dan Latin, preferensi lapisan lirik, serta kelola penyimpanan lokal browser Anda.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+  <script src="../js/theme-boot.js"></script>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-page="pengaturan">
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="container">
+    <div class="reading-container">
+      <div class="section-header">
+        <div>
+          <h1>Pengaturan</h1>
+          <p class="muted">Preferensi tampilan dan pengelolaan data lokal pada browser perangkat ini.</p>
+        </div>
+      </div>
+
+      <section class="settings-group" aria-labelledby="pref-theme-heading">
+        <h2 id="pref-theme-heading">Tema Tampilan</h2>
+        <p class="muted">Pilih tema warna yang paling nyaman untuk mata Anda.</p>
+        <div class="segmented-group" role="group" aria-label="Pilih tema tampilan">
+          <button type="button" class="btn" data-theme-choice="system" aria-pressed="false">Ikuti Sistem</button>
+          <button type="button" class="btn" data-theme-choice="light" aria-pressed="false">Mode Terang</button>
+          <button type="button" class="btn" data-theme-choice="dark" aria-pressed="false">Mode Gelap</button>
+        </div>
+      </section>
+
+      <section class="settings-group" aria-labelledby="pref-font-heading">
+        <h2 id="pref-font-heading">Ukuran Teks Baca</h2>
+        <p class="muted">Menyesuaikan ukuran huruf Arab, transliterasi Latin, dan terjemahan di halaman detail.</p>
+        <div class="segmented-group" role="group" aria-label="Pilih ukuran teks">
+          <button type="button" class="btn" data-font-choice="small" aria-pressed="false">Kecil</button>
+          <button type="button" class="btn" data-font-choice="medium" aria-pressed="false">Sedang (Standar)</button>
+          <button type="button" class="btn" data-font-choice="large" aria-pressed="false">Besar</button>
+        </div>
+
+        <div class="preview-box" aria-label="Pratinjau ukuran teks">
+          <span class="verse-layer-label">Pratinjau Tampilan Baca</span>
+          <p class="text-arabic" dir="rtl" lang="ar">يَا نَبِي سَلَامٌ عَلَيْكَ ۞ يَا رَسُوْل سَلَامٌ عَلَيْكَ</p>
+          <p class="text-latin" dir="ltr" lang="id">Yā Nabī salām 'alaika, yā Rasūl salām 'alaika</p>
+          <p class="text-translation" dir="ltr" lang="id">Wahai Nabi, salam sejahtera bagimu. Wahai Rasul, salam sejahtera bagimu.</p>
+        </div>
+      </section>
+
+      <section class="settings-group" aria-labelledby="pref-layers-heading">
+        <h2 id="pref-layers-heading">Lapisan Teks Default</h2>
+        <p class="muted">Atur bagian lirik yang otomatis ditampilkan saat membuka halaman detail sholawat.</p>
+        <div style="display:flex; flex-direction:column; gap:0.75rem; margin-top:0.75rem;">
+          <label style="display:flex; align-items:center; gap:0.6rem; min-height:44px; cursor:pointer;">
+            <input id="pref-show-latin" type="checkbox" style="width:20px; height:20px;">
+            <span>Tampilkan transliterasi Latin secara default</span>
+          </label>
+          <label style="display:flex; align-items:center; gap:0.6rem; min-height:44px; cursor:pointer;">
+            <input id="pref-show-translation" type="checkbox" style="width:20px; height:20px;">
+            <span>Tampilkan terjemahan Bahasa Indonesia secara default</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="settings-group" aria-labelledby="pref-storage-heading">
+        <h2 id="pref-storage-heading">Penyimpanan Lokal</h2>
+        <p class="muted">
+          Ashabul Jannah tidak memakai akun atau pelacakan pribadi. Daftar Favorit, Riwayat, dan Preferensi disimpan langsung di browser perangkat ini—membersihkan data situs browser akan ikut menghapusnya.
+        </p>
+
+        <dl style="display:grid; grid-template-columns:auto 1fr; gap:0.45rem 1rem; margin-block:1rem;">
+          <dt class="muted">Status Penyimpanan:</dt>
+          <dd id="settings-storage-status" style="margin:0; font-weight:600;">Memeriksa...</dd>
+          <dt class="muted">Jumlah Favorit:</dt>
+          <dd id="settings-fav-count" style="margin:0; font-weight:600;">0 item</dd>
+          <dt class="muted">Jumlah Riwayat:</dt>
+          <dd id="settings-history-count" style="margin:0; font-weight:600;">0 item</dd>
+        </dl>
+
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <a href="../kelola/" class="btn btn-primary">Kelola / Tambah Sholawat</a>
+          <button id="settings-clear-fav-btn" type="button" class="btn">Hapus Favorit</button>
+          <button id="settings-clear-history-btn" type="button" class="btn">Hapus Riwayat</button>
+          <button id="settings-reset-all-btn" type="button" class="btn btn-danger">Reset Semua Data Lokal</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav id="bottom-nav"></nav>
+  <footer id="site-footer"></footer>
+  <script type="module" src="../js/app.js"></script>
+</body>
+</html>

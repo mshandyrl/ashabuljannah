@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cat-maulid",
+    "slug": "sholawat-maulid",
+    "name": "Sholawat Maulid",
+    "description": "Bacaan sholawat dan pujian yang lazim dilantunkan dalam majelis maulid Nabi Muhammad SAW.",
+    "sortOrder": 1
+  },
+  {
+    "id": "cat-mujarobat",
+    "slug": "sholawat-doa",
+    "name": "Sholawat & Doa",
+    "description": "Sholawat yang disertai permohonan keberkahan, ketenangan hati, dan keselamatan.",
+    "sortOrder": 2
+  },
+  {
+    "id": "cat-ringkas",
+    "slug": "sholawat-ringkas",
+    "name": "Sholawat Ringkas",
+    "description": "Bacaan sholawat singkat yang mudah diamalkan sehari-hari dan di sela aktivitas.",
+    "sortOrder": 3
+  },
+  {
+    "id": "cat-qasidah",
+    "slug": "qasidah-pujian",
+    "name": "Qasidah & Pujian",
+    "description": "Syair dan qasidah pujian kepada Rasulullah SAW yang sering dibawakan dalam hadroh.",
+    "sortOrder": 4
+  },
+  {
+    "id": "cat-nusantara",
+    "slug": "tradisi-nusantara",
+    "name": "Tradisi Majelis",
+    "description": "Sholawat populer dalam tradisi majelis taklim, istighotsah, dan kegiatan keagamaan.",
+    "sortOrder": 5
+  }
+]

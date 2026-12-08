@@ -1,0 +1,413 @@
+[
+  {
+    "id": "sh-0001",
+    "slug": "ya-nabi-salam-alaika",
+    "title": "Ya Nabi Salam 'Alaika",
+    "aliases": [
+      "Ya Nabi Salam Alaika",
+      "Mahallul Qiyam",
+      "Ya Rasul Salam Alaika"
+    ],
+    "categoryIds": ["cat-maulid", "cat-nusantara"],
+    "description": "Bacaan salam dan pujian pembuka dalam rangkaian Mahallul Qiyam pada majelis maulid Nabi Muhammad SAW.",
+    "keywords": ["maulid", "mahallul qiyam", "salam", "barzanji", "simtudduror"],
+    "lyrics": {
+      "arabic": [
+        "يَا نَبِي سَلَامٌ عَلَيْكَ ۞ يَا رَسُوْل سَلَامٌ عَلَيْكَ",
+        "يَا حَبِيْب سَلَامٌ عَلَيْكَ ۞ صَلَوَاتُ اللهِ عَلَيْكَ",
+        "أَشْرَقَ الْبَدْرُ عَلَيْنَا ۞ فَاخْتَفَتْ مِنْهُ الْبُدُوْرُ",
+        "مِثْلَ حُسْنِكَ مَا رَأَيْنَا ۞ قَطُّ يَا وَجْهَ السُّرُوْرِ",
+        "أَنْتَ شَمْسٌ أَنْتَ بَدْرٌ ۞ أَنْتَ نُوْرٌ فَوْقَ نُوْرٍ",
+        "أَنْتَ إِكْسِيْرٌ وَغَالِي ۞ أَنْتَ مِصْبَاحُ الصُّدُوْرِ"
+      ],
+      "latin": [
+        "Yā Nabī salām 'alaika, yā Rasūl salām 'alaika",
+        "Yā Habīb salām 'alaika, shalawātullāhi 'alaika",
+        "Asyraqal badru 'alainā, fakhtafat minhul budūru",
+        "Mitsla husnika mā ra'ainā, qatthu yā wajhas-surūri",
+        "Anta syamsun anta badrun, anta nūrun fauqa nūrin",
+        "Anta iksīrun wa ghālī, anta mishbāhus-shudūri"
+      ],
+      "translation": [
+        "Wahai Nabi, salam sejahtera bagimu. Wahai Rasul, salam sejahtera bagimu.",
+        "Wahai Kekasih Allah, salam sejahtera bagimu. Rahmat dan sholawat Allah semoga tercurah atasmu.",
+        "Telah terbit bulan purnama menyinari kami, sehingga pudarlah cahaya purnama-purnama lainnya.",
+        "Keindahan sepertimu belum pernah kami saksikan sama sekali, wahai wajah yang memancarkan kegembiraan.",
+        "Engkau laksana matahari, engkau laksana bulan purnama, engkau cahaya di atas cahaya.",
+        "Engkau bagai mutiara yang amat berharga, engkaulah pelita bagi seluruh hati."
+      ]
+    },
+    "isPopular": true,
+    "isRecommended": true,
+    "addedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Rangkaian Mahallul Qiyam — Kitab Maulid Al-Barzanji / Ad-Diba'i (Perlu verifikasi redaksi final)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Menampilkan bait inti pembuka Mahallul Qiyam; variasi susunan bait dapat berbeda antar majelis."
+  },
+  {
+    "id": "sh-0002",
+    "slug": "sholawat-nariyah",
+    "title": "Sholawat Nariyah",
+    "aliases": [
+      "Sholawat Tafrijiyah",
+      "Sholawat Kamilah",
+      "Allahumma Shalli Shalatan Kamilatan"
+    ],
+    "categoryIds": ["cat-mujarobat", "cat-nusantara"],
+    "description": "Dikenal juga sebagai Sholawat Tafrijiyah atau Kamilah, berisi pujian sempurna kepada Nabi Muhammad SAW dan doa kelapangan urusan.",
+    "keywords": ["nariyah", "tafrijiyah", "kamilah", "doa", "kelapangan"],
+    "lyrics": {
+      "arabic": [
+        "اَللّٰهُمَّ صَلِّ صَلَاةً كَامِلَةً وَسَلِّمْ سَلَامًا تَامًّا عَلَى سَيِّدِنَا مُحَمَّدِ الَّذِيْ تَنْحَلُّ بِهِ الْعُقَدُ وَتَنْفَرِجُ بِهِ الْكُرَبُ",
+        "وَتُقْضَى بِهِ الْحَوَائِجُ وَتُنَالُ بِهِ الرَّغَائِبُ وَحُسْنُ الْخَوَاتِمِ وَيُسْتَسْقَى الْغَمَامُ بِوَجْهِهِ الْكَرِيْمِ",
+        "وَعَلَى آلِهِ وَصَحْبِهِ فِيْ كُلِّ لَمْحَةٍ وَنَفَسٍ بِعَدَدِ كُلِّ مَعْلُوْمٍ لَكَ"
+      ],
+      "latin": [
+        "Allāhumma shalli shalātan kāmilatan wa sallim salāman tāmman 'alā sayyidinā Muhammadinil-ladzī tanhallu bihil-'uqadu wa tanfariju bihil-kurabu",
+        "Wa tuqdhā bihil-hawā'iju wa tunālu bihir-raghā'ibu wa husnul-khawātimi wa yustasqal-ghamāmu biwajhihil-karīmi",
+        "Wa 'alā ālihī wa shahbihī fī kulli lamhatin wa nafasin bi'adadi kulli ma'lūmin laka"
+      ],
+      "translation": [
+        "Ya Allah, limpahkanlah sholawat yang sempurna dan curahkanlah salam kesejahteraan yang penuh kepada junjungan kami Nabi Muhammad, yang dengan sebab beliau segala ikatan kesulitan terurai dan segala kesusahan menjadi lapang.",
+        "Dengan sebab beliau pula segala hajat terpenuhi, segala harapan diraih, husnul khatimah dicapai, dan hujan rahmat diturunkan berkat wajahnya yang mulia.",
+        "Dan semoga tercurah pula kepada keluarga serta para sahabatnya pada setiap kedipan mata dan hembusan napas, sebanyak bilangan segala sesuatu yang Engkau ketahui."
+      ]
+    },
+    "isPopular": true,
+    "isRecommended": true,
+    "addedAt": "2026-12-07",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Tradisi Sholawat Tafrijiyah / Kamilah (Perlu verifikasi redaksi final)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Sebagian riwayat menambahkan lafaz 'Sayyidina' sebelum nama Nabi Muhammad SAW."
+  },
+  {
+    "id": "sh-0003",
+    "slug": "sholawat-tibbil-qulub",
+    "title": "Sholawat Tibbil Qulub",
+    "aliases": [
+      "Sholawat Syifa",
+      "Thibbil Qulub",
+      "Allahumma Shalli Ala Sayyidina Muhammadin Thibbil Qulub"
+    ],
+    "categoryIds": ["cat-mujarobat", "cat-nusantara"],
+    "description": "Sholawat yang dikenal sebagai Sholawat Syifa dengan doa ketenteraman hati dan kesehatan jasmani maupun rohani.",
+    "keywords": ["tibbil qulub", "thibbil qulub", "syifa", "kesehatan", "obat hati"],
+    "lyrics": {
+      "arabic": [
+        "اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ طِبِّ الْقُلُوْبِ وَدَوَائِهَا",
+        "وَعَافِيَةِ الْأَبْدَانِ وَشِفَائِهَا ۞ وَنُوْرِ الْأَبْصَارِ وَضِيَائِهَا",
+        "وَعَلَى آلِهِ وَصَحْبِهِ وَسَلِّمْ"
+      ],
+      "latin": [
+        "Allāhumma shalli 'alā sayyidinā Muhammadin thibbil-qulūbi wa dawā'ihā",
+        "Wa 'āfiyatil-abdāni wa syifā'ihā, wa nūril-abshāri wa dhiyā'ihā",
+        "Wa 'alā ālihī wa shahbihī wa sallim"
+      ],
+      "translation": [
+        "Ya Allah, curahkanlah rahmat kepada junjungan kami Nabi Muhammad, sebagai penawar hati dan obatnya,",
+        "penyehat badan dan kesembuhannya, serta cahaya penglihatan dan sinarnya,",
+        "dan limpahkanlah pula kepada keluarga dan para sahabatnya beserta salam."
+      ]
+    },
+    "isPopular": true,
+    "isRecommended": false,
+    "addedAt": "2026-12-06",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Kumpulan Sholawat Majelis Taklim — Sholawat Syifa / Tibbil Qulub (Perlu verifikasi redaksi final)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Pada beberapa versi terdapat kata 'bārik' sebelum 'wa sallim'."
+  },
+  {
+    "id": "sh-0004",
+    "slug": "sholawat-badar",
+    "title": "Sholawat Badar",
+    "aliases": [
+      "Shalatullah Salamullah",
+      "Sholawat Badriyah",
+      "Shalatullah Ala Thaha Rasulillah"
+    ],
+    "categoryIds": ["cat-nusantara", "cat-qasidah"],
+    "description": "Sholawat Badriyah gubahan KH. Ali Manshur yang sangat dikenal di Nusantara dan sering dilantunkan dalam berbagai acara keagamaan.",
+    "keywords": ["badar", "badriyah", "shalatullah salamullah", "thaha", "ahlul badri"],
+    "lyrics": {
+      "arabic": [
+        "صَلَاةُ اللهِ سَلَامُ اللهِ ۞ عَلَى طٰهَ رَسُوْلِ اللهِ",
+        "صَلَاةُ اللهِ سَلَامُ اللهِ ۞ عَلَى يٰسٓ حَبِيْبِ اللهِ",
+        "تَوَسَّلْنَا بِبِسْمِ اللهِ ۞ وَبِالْهَادِي رَسُوْلِ اللهِ",
+        "وَكُلِّ مُجَاهِدٍ لِلّٰهِ ۞ بِأَهْلِ الْبَدْرِ يَا اَللهُ"
+      ],
+      "latin": [
+        "Shalātullāhi salāmullāhi 'alā Thāhā Rasūlillāhi",
+        "Shalātullāhi salāmullāhi 'alā Yāsīn Habībillāhi",
+        "Tawassalnā bibismillāhi wa bil-hādī Rasūlillāhi",
+        "Wa kulli mujāhidin lillāhi bi-ahlil-badri yā Allāhu"
+      ],
+      "translation": [
+        "Rahmat Allah dan salam Allah semoga tercurah kepada Thaha (Nabi Muhammad), utusan Allah.",
+        "Rahmat Allah dan salam Allah semoga tercurah kepada Yasin (Nabi Muhammad), kekasih Allah.",
+        "Kami bertawasul dengan nama Allah dan dengan Sang Pembawa Petunjuk, utusan Allah,",
+        "serta seluruh pejuang di jalan Allah, berkat kemuliaan para pejuang Badar, ya Allah."
+      ]
+    },
+    "isPopular": true,
+    "isRecommended": true,
+    "addedAt": "2026-12-05",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Karya KH. Ali Manshur — Bait Pembuka Sholawat Badar (Perlu verifikasi redaksi final)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Ditampilkan bait pembuka yang paling umum dibaca pada pembukaan majelis."
+  },
+  {
+    "id": "sh-0005",
+    "slug": "sholawat-jibril",
+    "title": "Sholawat Jibril",
+    "aliases": [
+      "Shallallahu Ala Muhammad",
+      "Sholawat Jabrail"
+    ],
+    "categoryIds": ["cat-ringkas"],
+    "description": "Sholawat singkat yang mudah diamalkan secara berulang dalam dzikir harian.",
+    "keywords": ["jibril", "shallallahu ala muhammad", "ringkas", "dzikir"],
+    "lyrics": {
+      "arabic": [
+        "صَلَّى اللهُ عَلَى مُحَمَّدٍ",
+        "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ"
+      ],
+      "latin": [
+        "Shallallāhu 'alā Muhammad",
+        "Shallallāhu 'alaihi wa sallam"
+      ],
+      "translation": [
+        "Semoga Allah melimpahkan rahmat kepada Nabi Muhammad.",
+        "Semoga Allah melimpahkan rahmat dan salam kepadanya."
+      ]
+    },
+    "isPopular": false,
+    "isRecommended": true,
+    "addedAt": "2026-12-04",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Bacaan Sholawat Ringkas dalam Majelis Dzikir (Perlu verifikasi redaksi final)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Lazim dibaca baris pertama saja atau digabung dengan baris kedua."
+  },
+  {
+    "id": "sh-0006",
+    "slug": "sholawat-busyro",
+    "title": "Sholawat Busyro",
+    "aliases": [
+      "Allahumma Shalli Wa Sallim Ala Sayyidina Muhammadin Shahibil Busyra"
+    ],
+    "categoryIds": ["cat-mujarobat", "cat-ringkas"],
+    "description": "Sholawat yang memohon berita gembira, kelapangan hati, serta keselamatan bagi keluarga dan umat.",
+    "keywords": ["busyro", "kabar gembira", "doa", "ketenangan"],
+    "lyrics": {
+      "arabic": [
+        "اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ صَاحِبِ الْبُشْرَى صَلَاةً تُبَشِّرُنَا بِهَا",
+        "وَأَهْلَنَا وَأَوْلَادَنَا وَجَمِيْعَ مَشَايِخِنَا وَمُعَلِّمِيْنَا وَطَلَبَتَنَا وَطَالِبَاتِنَا",
+        "مِنْ يَوْمِنَا هٰذَا إِلَى يَوْمِ الْآخِرَةِ"
+      ],
+      "latin": [
+        "Allāhumma shalli wa sallim 'alā sayyidinā Muhammadin shāhibil-busyrā shalātan tubasysyirunā bihā",
+        "Wa ahlanā wa aulādanā wa jamī'a masyāyikhinā wa mu'allimīnā wa thalabatanā wa thālibātinā",
+        "Min yauminā hādzā ilā yaumil-ākhirati"
+      ],
+      "translation": [
+        "Ya Allah, limpahkanlah sholawat dan salam kepada junjungan kami Nabi Muhammad, pembawa kabar gembira, dengan sholawat yang dengannya Engkau memberi kabar gembira kepada kami,",
+        "keluarga kami, anak-anak kami, seluruh guru dan pengajar kami, serta para murid laki-laki dan perempuan kami,",
+        "sejak hari ini hingga hari akhirat kelak."
+      ]
+    },
+    "isPopular": false,
+    "isRecommended": false,
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Ijazah Sholawat Busyro — Majelis Sholawat (Perlu verifikasi redaksi final)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": ""
+  },
+  {
+    "id": "sh-0007",
+    "slug": "qomarun",
+    "title": "Qomarun",
+    "aliases": [
+      "Qamarun",
+      "Qomarun Sidnan Nabi"
+    ],
+    "categoryIds": ["cat-qasidah"],
+    "description": "Qasidah pujian yang menggambarkan ketampanan, akhlak mulia, dan cahaya keteladanan Nabi Muhammad SAW.",
+    "keywords": ["qomarun", "qamarun", "sidnan nabi", "hadroh", "qasidah"],
+    "lyrics": {
+      "arabic": [
+        "قَمَرٌ قَمَرٌ قَمَرٌ سِيدْنَا النَّبِي قَمَرٌ",
+        "وَجَمِيْلٌ وَجَمِيْلٌ وَجَمِيْلٌ سِيدْنَا النَّبِي وَجَمِيْلٌ",
+        "وَكَفُّ الْمُصْطَفَى كَالْوَرْدِ نَادِي ۞ وَعِطْرُهَا يَبْقَى إِذَا مَسَّتْ أَيَادِي",
+        "وَعَمَّ نَوَالُهَا كُلَّ الْعِبَادِ ۞ حَبِيْبُ اللهِ يَا خَيْرَ الْبَرَايَا"
+      ],
+      "latin": [
+        "Qamarun, qamarun, qamarun sīdnan-Nabī qamarun",
+        "Wa jamīlun, wa jamīlun, wa jamīlun sīdnan-Nabī wa jamīlun",
+        "Wa kafful-Musthafā kal-wardi nādī, wa 'ithruhā yabqā idzā massat ayādī",
+        "Wa 'amma nawāluhā kullal-'ibādī, habībullāhi yā khairal-barāyā"
+      ],
+      "translation": [
+        "Bagai bulan purnama, junjungan kita Nabi Muhammad bagai bulan purnama.",
+        "Dan sungguh indah, junjungan kita Nabi Muhammad sungguh mempesona keindahannya.",
+        "Telapak tangan Sang Terpilih (Nabi) selembut mawar yang berembun, dan keharumannya tetap melekat saat menyentuh tangan-tangan lain.",
+        "Pemberian dan kemurahannya merata bagi seluruh hamba, wahai kekasih Allah, sebaik-baik seluruh makhluk."
+      ]
+    },
+    "isPopular": true,
+    "isRecommended": false,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Qasidah Hadroh Populer — Qamarun (Perlu verifikasi redaksi final)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Pada pengucapan hadroh sering dibaca 'Sidnan Nabi'."
+  },
+  {
+    "id": "sh-0008",
+    "slug": "assalamualaik-zainal-anbiya",
+    "title": "Assalamu'alaik Zainal Anbiya",
+    "aliases": [
+      "Assalamualaik",
+      "Zainal Anbiya"
+    ],
+    "categoryIds": ["cat-maulid", "cat-qasidah"],
+    "description": "Qasidah salam kepada Nabi Muhammad SAW sebagai penghulu dan hiasan para nabi serta rasul.",
+    "keywords": ["assalamualaik", "zainal anbiya", "salam", "maulid"],
+    "lyrics": {
+      "arabic": [
+        "اَلسَّلَامُ عَلَيْكَ زَيْنَ الْأَنْبِيَاءِ",
+        "اَلسَّلَامُ عَلَيْكَ أَتْقَى الْأَتْقِيَاءِ",
+        "اَلسَّلَامُ عَلَيْكَ أَصْفَى الْأَصْفِيَاءِ",
+        "اَلسَّلَامُ عَلَيْكَ أَزْكَى الْأَزْكِيَاءِ"
+      ],
+      "latin": [
+        "As-salāmu 'alaika zainal-anbiyā'i",
+        "As-salāmu 'alaika atqal-atqiyā'i",
+        "As-salāmu 'alaika ashfal-ashfiyā'i",
+        "As-salāmu 'alaika azkal-azkiyā'i"
+      ],
+      "translation": [
+        "Salam sejahtera atasmu, wahai hiasan seluruh para nabi.",
+        "Salam sejahtera atasmu, wahai orang yang paling bertakwa di antara orang-orang bertakwa.",
+        "Salam sejahtera atasmu, wahai insan yang paling suci di antara hamba-hamba pilihan.",
+        "Salam sejahtera atasmu, wahai sosok yang paling bersih jiwanya di antara orang-orang suci."
+      ]
+    },
+    "isPopular": false,
+    "isRecommended": false,
+    "addedAt": "2026-12-01",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Kumpulan Qasidah Maulid — Assalamu'alaik Zainal Anbiya (Perlu verifikasi redaksi final)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Menampilkan empat bait pembuka; versi lengkap memiliki lanjutan bait salam kepada para sahabat dan keluarga Nabi."
+  },
+  {
+    "id": "sh-0009",
+    "slug": "sholawat-fatih",
+    "title": "Sholawat Al-Fatih",
+    "aliases": [
+      "Sholawat Fatih",
+      "Allahumma Shalli Ala Sayyidina Muhammadinil Fatih"
+    ],
+    "categoryIds": ["cat-mujarobat", "cat-ringkas"],
+    "description": "Sholawat yang memuji kedudukan Nabi Muhammad SAW sebagai pembuka pintu kebaikan dan penutup para nabi.",
+    "keywords": ["fatih", "al-fatih", "pembuka", "penutup nabi"],
+    "lyrics": {
+      "arabic": [
+        "اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ الْفَاتِحِ لِمَا أُغْلِقَ وَالْخَاتِمِ لِمَا سَبَقَ",
+        "نَاصِرِ الْحَقِّ بِالْحَقِّ وَالْهَادِي إِلَى صِرَاطِكَ الْمُسْتَقِيْمِ",
+        "وَعَلَى آلِهِ حَقَّ قَدْرِهِ وَمِقْدَارِهِ الْعَظِيْمِ"
+      ],
+      "latin": [
+        "Allāhumma shalli 'alā sayyidinā Muhammadinil-fātihi limā ughliqa wal-khātimi limā sabaqa",
+        "Nāshiril-haqqi bil-haqqi wal-hādī ilā shirāthikal-mustaqīmi",
+        "Wa 'alā ālihī haqqa qadrihī wa miqdārihil-'azhīmi"
+      ],
+      "translation": []
+    },
+    "isPopular": false,
+    "isRecommended": false,
+    "addedAt": "2026-11-30",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Tradisi Sholawat Al-Fatih — Kumpulan Wirid & Sholawat (Perlu verifikasi redaksi & terjemahan)"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Terjemahan belum disertakan pada entri ini sambil menunggu pemeriksaan redaksi terjemahan."
+  },
+  {
+    "id": "sh-0010",
+    "slug": "sholawat-ibrahimiyah",
+    "title": "Sholawat Ibrahimiyah",
+    "aliases": [
+      "Sholawat Tasyahhud",
+      "Allahumma Shalli Ala Muhammad Wa Ala Ali Muhammad"
+    ],
+    "categoryIds": ["cat-ringkas", "cat-nusantara"],
+    "description": "Lafaz sholawat yang dibaca pada tasyahhud akhir shalat sesuai tuntunan hadis sahih.",
+    "keywords": ["ibrahimiyah", "tasyahud", "shalat", "hadis"],
+    "lyrics": {
+      "arabic": [
+        "اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيْمَ وَعَلَى آلِ إِبْرَاهِيْمَ إِنَّكَ حَمِيْدٌ مَجِيْدٌ",
+        "اَللّٰهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيْمَ وَعَلَى آلِ إِبْرَاهِيْمَ إِنَّكَ حَمِيْدٌ مَجِيْدٌ"
+      ],
+      "latin": [
+        "Allāhumma shalli 'alā Muhammadin wa 'alā āli Muhammadin kamā shallaita 'alā Ibrāhīma wa 'alā āli Ibrāhīma innaka hamīdun majīd",
+        "Allāhumma bārik 'alā Muhammadin wa 'alā āli Muhammadin kamā bārakta 'alā Ibrāhīma wa 'alā āli Ibrāhīma innaka hamīdun majīd"
+      ],
+      "translation": [
+        "Ya Allah, limpahkanlah rahmat kepada Nabi Muhammad dan kepada keluarga Nabi Muhammad, sebagaimana Engkau telah melimpahkan rahmat kepada Nabi Ibrahim dan kepada keluarga Nabi Ibrahim. Sesungguhnya Engkau Maha Terpuji lagi Maha Mulia.",
+        "Ya Allah, berkahilah Nabi Muhammad dan keluarga Nabi Muhammad, sebagaimana Engkau telah memberkahi Nabi Ibrahim dan keluarga Nabi Ibrahim. Sesungguhnya Engkau Maha Terpuji lagi Maha Mulia."
+      ]
+    },
+    "isPopular": false,
+    "isRecommended": true,
+    "addedAt": "2026-11-29",
+    "updatedAt": "2026-12-08",
+    "sources": [
+      {
+        "label": "Hadis Riwayat Bukhari & Muslim — Lafaz Sholawat Tasyahhud"
+      }
+    ],
+    "contentStatus": "published",
+    "notes": "Lafaz dengan tambahan kata 'Sayyidina' di luar shalat juga dikenal luas di masyarakat."
+  }
+]

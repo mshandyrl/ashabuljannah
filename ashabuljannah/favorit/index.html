@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="aj-base" content="..">
+  <title>Favorit Saya — Ashabul Jannah</title>
+  <meta name="description" content="Daftar lirik sholawat favorit yang tersimpan secara lokal di browser perangkat Anda tanpa perlu login.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+  <script src="../js/theme-boot.js"></script>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body data-page="favorit">
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="container">
+    <div class="section-header">
+      <div>
+        <h1>Favorit Saya</h1>
+        <p id="favorites-count" class="muted" aria-live="polite">Memuat daftar favorit...</p>
+      </div>
+      <a href="../sholawat/" class="section-link">Tambah dari Katalog →</a>
+    </div>
+
+    <div id="favorites-notice-mount"></div>
+    <div id="favorites-list" class="card-grid"></div>
+  </main>
+
+  <nav id="bottom-nav"></nav>
+  <footer id="site-footer"></footer>
+  <script type="module" src="../js/app.js"></script>
+</body>
+</html>
